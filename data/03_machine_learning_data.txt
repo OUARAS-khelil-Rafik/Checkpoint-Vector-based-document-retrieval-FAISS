@@ -1,0 +1,1 @@
+Machine learning systems depend on high-quality training data. Data cleaning, feature engineering, validation, and representative samples are important for building reliable predictive models.

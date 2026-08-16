@@ -1,0 +1,1 @@
+Natural language processing enables computers to work with human language. Modern NLP systems use embeddings to represent text semantically, supporting classification, retrieval, clustering, and question answering.

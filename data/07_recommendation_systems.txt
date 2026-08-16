@@ -1,0 +1,1 @@
+Recommendation systems use behavioral and content information to suggest products, articles, videos, or services. Vector representations can capture similarities between users, items, and documents.

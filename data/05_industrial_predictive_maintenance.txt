@@ -1,0 +1,1 @@
+Industrial AI can support predictive maintenance by analyzing sensor readings from machines. Models can detect patterns associated with equipment failures and help organizations schedule maintenance before breakdowns occur.

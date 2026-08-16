@@ -1,0 +1,1 @@
+Text embeddings convert sentences or documents into numerical vectors that encode semantic information. Semantic search compares a query vector with document vectors to find conceptually relevant content.

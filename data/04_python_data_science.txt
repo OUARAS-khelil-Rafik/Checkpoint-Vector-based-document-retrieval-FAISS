@@ -1,0 +1,1 @@
+Python is widely used in data science because it has a rich ecosystem for data manipulation, visualization, machine learning, and artificial intelligence. Libraries such as NumPy, pandas, and scikit-learn are commonly used.

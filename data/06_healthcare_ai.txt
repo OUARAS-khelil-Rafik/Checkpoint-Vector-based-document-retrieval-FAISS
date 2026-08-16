@@ -1,0 +1,1 @@
+AI in healthcare can assist with medical image analysis, clinical decision support, patient risk prediction, and workflow automation. Human expertise remains important when interpreting model outputs.

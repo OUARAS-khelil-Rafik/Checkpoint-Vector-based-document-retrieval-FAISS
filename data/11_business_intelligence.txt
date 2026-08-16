@@ -1,0 +1,1 @@
+Business intelligence transforms organizational data into reports, dashboards, and insights. Combining BI with machine learning can help organizations identify trends, forecast outcomes, and support strategic decisions.

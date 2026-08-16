@@ -1,0 +1,1 @@
+Retrieval-augmented generation combines information retrieval with a language model. Relevant documents are retrieved from a vector index and supplied as context so the model can produce grounded answers.
